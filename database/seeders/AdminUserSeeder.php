@@ -13,7 +13,8 @@ class AdminUserSeeder extends Seeder
         $password = env('ADMIN_PASSWORD');
 
         if (blank($email) || blank($password)) {
-            throw new \RuntimeException('Set ADMIN_EMAIL and ADMIN_PASSWORD in .env before seeding the admin user.');
+            $this->command?->warn('Skipping AdminUserSeeder: ADMIN_EMAIL or ADMIN_PASSWORD not set.');
+            return;
         }
 
         $admin = User::query()->where('is_admin', true)->first() ?? new User();
@@ -21,7 +22,7 @@ class AdminUserSeeder extends Seeder
         $admin->fill([
             'name' => env('ADMIN_NAME', 'Store Admin'),
             'email' => $email,
-            'password' => $password, // hashed automatically by the User model cast
+            'password' => $password,
             'is_admin' => true,
         ])->save();
     }
