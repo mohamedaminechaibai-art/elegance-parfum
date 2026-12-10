@@ -1,9 +1,6 @@
 {
     "$schema": "https://www.schemastore.org/package.json",
     "private": true,
-    "overrides": {
-        "rollup": "npm:@rollup/wasm-node@^4.52.0"
-    },
     "type": "module",
     "scripts": {
         "build": "vite build",
@@ -24,7 +21,6 @@
     "dependencies": {
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
-        "rollup": "npm:@rollup/wasm-node@^4.70.2",
         "vue": "^3.5.47"
     }
 }
