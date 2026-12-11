@@ -4,12 +4,18 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>Élysée — Eau de Parfum</title>
-    <meta name="description" content="Élysée: one house, two signatures. A male and a female eau de parfum, 100 ml.">
+    <title>Élégance — Eau de Parfum</title>
+    <meta name="description" content="Élégance: one house, two signatures. A male and a female eau de parfum, 100 ml.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Handlee&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        .font-brand {
+            font-family: 'Handlee', cursive;
+        }
+    </style>
 
     {{-- Apply the saved day/night choice before the page paints --}}
     <script>
@@ -31,7 +37,7 @@
     {{-- Header --}}
     <header class="sticky top-0 z-40 border-b border-black/5 bg-white/85 backdrop-blur-md">
         <div class="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-5 lg:px-10">
-            <a href="/" class="font-display text-2xl tracking-[0.28em] leading-none">ÉLYSÉE</a>
+            <a href="/" class="font-brand text-3xl tracking-[0.12em] leading-none">Élégance</a>
 
             <nav class="hidden items-center gap-9 text-[10px] uppercase tracking-[0.28em] text-black/50 md:flex">
                 <a href="#collection" class="transition-colors hover:text-black">The Collection</a>
@@ -82,7 +88,7 @@
                     </h1>
 
                     <p class="mt-7 max-w-[46ch] text-[15px] leading-relaxed text-black/55">
-                        Élysée is built on a single idea: the same quiet elegance, worn two ways.
+                        <span class="font-brand text-lg text-black/80">Élégance</span> is built on a single idea: the same quiet elegance, worn two ways.
                         Choose the male edition or the female edition. The room changes colour with you.
                     </p>
 
@@ -120,10 +126,10 @@
 
                     <div class="relative grid grid-cols-2 gap-4">
                         <figure class="animate-float overflow-hidden rounded-sm shadow-[0_30px_60px_-40px_rgba(20,16,15,0.7)]">
-                            <img src="{{ asset('images/him.jpg') }}" alt="Élysée pour Homme bottle" class="h-full w-full object-cover" width="880" height="1184">
+                            <img src="{{ asset('images/him.jpg') }}" alt="Élégance pour Homme bottle" class="h-full w-full object-cover" width="880" height="1184">
                         </figure>
                         <figure class="animate-float mt-14 overflow-hidden rounded-sm shadow-[0_30px_60px_-40px_rgba(20,16,15,0.7)]" style="animation-delay: 1.6s">
-                            <img src="{{ asset('images/her.jpg') }}" alt="Élysée pour Femme bottle" class="h-full w-full object-cover" width="880" height="1184">
+                            <img src="{{ asset('images/her.jpg') }}" alt="Élégance pour Femme bottle" class="h-full w-full object-cover" width="880" height="1184">
                         </figure>
                     </div>
 
@@ -185,8 +191,8 @@
 
     <footer class="border-t border-black/10">
         <div class="mx-auto flex max-w-6xl flex-col gap-6 px-6 py-10 text-[10px] uppercase tracking-[0.26em] text-black/40 sm:flex-row sm:items-center sm:justify-between lg:px-10">
-            <p class="font-display text-xl tracking-[0.3em] text-black">ÉLYSÉE</p>
-            <p>© {{ date('Y') }} Élysée Parfums</p>
+            <p class="font-brand text-2xl normal-case tracking-[0.12em] text-black">Élégance</p>
+            <p>© {{ date('Y') }} <span class="font-brand text-sm normal-case tracking-[0.08em]">Élégance</span> Parfums</p>
             <p>Composed in Grasse</p>
         </div>
     </footer>
